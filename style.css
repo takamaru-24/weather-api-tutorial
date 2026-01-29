@@ -1,0 +1,93 @@
+* {
+    padding: 0; 
+     margin: 0;
+}
+
+
+/* ==================================== */
+/* 天気アプリの基本スタイル */
+/* ==================================== */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: #eef1f4;
+    color: #333;
+    display: flex;
+    justify-content: center;
+
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+#weather-container {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba (0, 0, 0, 0.1);
+    padding: 30px;
+    text-align: center;
+    width: 300px;
+    transition: all 0.3s ease-in-out;
+}
+
+#weather-container h2 {
+    font-size: 2rem;
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+/* #weather-container p {
+    font-size: 1.2rem;
+    margin: 8px 0;
+} */
+
+#temperature {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: #3498db;
+    margin: 15px 0;
+}
+
+#weather-container img {
+    width: 80px;
+    height: 80px;
+    margin-top: 10px;
+}
+
+
+/* ユーザー入力フォームのスタイル */
+#search-form{
+    display: flex;
+    gap: 10px;
+ margin-top: 20px;   
+}
+
+#city-input{
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid#ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+#search-button{
+    padding: 10px 20px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition:background-color 0.3s;
+}
+
+#search-button:hover{
+    background-color: #2980b9;
+}
+
+/* エラーメッセージのスタイル */
+#error-message{
+    color: #e74c3c;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
